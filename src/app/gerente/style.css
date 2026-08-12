@@ -1,0 +1,350 @@
+/* --- Royal Blue Liquid Glass Design System --- */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0b1329;
+    color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Container Principal em Tela Dividida */
+.royal-login-wrapper {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Fundo Líquido com Azul Royale Dinâmico */
+.royal-liquid-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #090d1f 0%, #1e3a8a 50%, #2563eb 100%);
+    z-index: 1;
+}
+
+.liquid-blob {
+    position: absolute;
+    filter: blur(80px);
+    opacity: 0.5;
+    animation: floatBlob 12s ease-in-out infinite alternate;
+}
+
+.blob-1 {
+    width: 400px;
+    height: 400px;
+    background: #3b82f6;
+    top: -100px;
+    left: -100px;
+}
+
+.blob-2 {
+    width: 500px;
+    height: 500px;
+    background: #1d4ed8;
+    bottom: -150px;
+    right: -100px;
+    animation-delay: -6s;
+}
+
+@keyframes floatBlob {
+    0% { transform: translate(0px, 0px) scale(1); }
+    100% { transform: translate(40px, 60px) scale(1.1); }
+}
+
+/* Janela Geral do Login */
+.royal-login-container {
+    position: relative;
+    z-index: 10;
+    width: 90vw;
+    max-width: 1200px;
+    height: 85vh;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 36px;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.6), inset 0 1px 2px rgba(255, 255, 255, 0.3);
+    display: flex;
+    overflow: hidden;
+}
+
+/* Seção Esquerda (Formulário) */
+.royal-form-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.royal-form-box {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.royal-brand-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(37, 99, 235, 0.2);
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    padding: 6px 14px;
+    border-radius: 30px;
+    color: #93c5fd;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: fit-content;
+    margin-bottom: 24px;
+}
+
+.royal-title-group h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    margin-bottom: 6px;
+}
+
+.royal-title-group p {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+/* Campos de Input Sleek */
+.royal-field-group {
+    margin-bottom: 20px;
+}
+
+.royal-field-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #cbd5e1;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+}
+
+.royal-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 15px 18px;
+    border-radius: 16px;
+    font-size: 15px;
+    color: #ffffff;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.royal-input::placeholder {
+    color: #64748b;
+}
+
+.royal-input:focus {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.25);
+}
+
+/* Opções de Linha (Lembrar / Esqueceu) */
+.royal-row-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+.royal-remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #cbd5e1;
+    cursor: pointer;
+}
+
+.royal-remember input {
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.royal-forgot-link {
+    color: #60a5fa;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.royal-forgot-link:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+/* Botões de Ação */
+.royal-btn-primary {
+    width: 100%;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: #ffffff;
+    border: none;
+    padding: 16px;
+    border-radius: 16px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+    transition: all 0.3s ease;
+    margin-bottom: 12px;
+}
+
+.royal-btn-primary:hover {
+    background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.6);
+}
+
+.royal-btn-google {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.royal-btn-google:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+}
+
+.royal-footer-create {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.royal-footer-create a {
+    color: #60a5fa;
+    font-weight: 700;
+    margin-left: 6px;
+    transition: color 0.2s ease;
+}
+
+.royal-footer-create a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Seção Direita (Imagem com Vidro Líquido Flutuante) */
+.royal-image-section {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.royal-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.royal-glass-overlay {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    background: linear-gradient(to top, rgba(9, 13, 31, 0.95) 0%, rgba(9, 13, 31, 0.4) 70%, transparent 100%);
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.royal-testimonial-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.royal-quote {
+    font-size: 14px;
+    font-weight: 500;
+    color: #f1f5f9;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.royal-author-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 12px;
+}
+
+.royal-author-meta strong {
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.royal-author-meta span {
+    font-size: 11px;
+    color: #93c5fd;
+}
+
+.royal-stars {
+    display: flex;
+    gap: 4px;
+    color: #f59e0b;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 900px) {
+    .royal-login-container {
+        flex-direction: column;
+        width: 95vw;
+        height: 90vh;
+    }
+    .royal-image-section {
+        display: none;
+    }
+}

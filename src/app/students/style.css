@@ -1,0 +1,300 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    text-decoration: none;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+.stlogin {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.daya{
+    color: #0f6dba;
+}
+
+/* --- Header / Nav & SVG --- */
+.svg-case {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    right: 0;
+    z-index: 1;
+}
+.svg {
+    height: 140px;
+    width: 100%;
+}
+.paths {
+    fill: #0f6dba;
+    filter: drop-shadow(0px 4px 10px rgba(0, 0, 0, 0.15));
+}
+
+.nav-items {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100vw;
+    margin-top: 5px;
+}
+.nav-logo {
+    height: 70px;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: -3rem;
+    animation: fadeInDown 0.8s ease-out;
+}
+.logo-icon {
+    width: 70px;
+    height: 70px;
+}
+.irma {
+    font-size: 3rem;
+    text-shadow: 5px 5px 10px rgb(2, 37, 66);
+    color: #f0eded;
+}
+.lang-tag {
+    height: 45px;
+    width: 46px;
+    border-radius: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 1.2rem;
+    background-color: #f5ad1c;
+    box-shadow: 0px 0px 1px 4px #f5aa1550;
+    border: 3px solid rgb(232, 232, 232);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: fadeInDown 0.8s ease-out;
+}
+
+.lang-tag:hover {
+    background-color: rgb(15, 109, 186);
+    box-shadow: 0px 0px 1px 4px #15c1f531;
+}
+
+/* --- Login Section --- */
+.login-case {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    margin-top: 5rem;
+    padding: 2.5rem 2rem;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06), 0 5px 15px rgba(0, 0, 0, 0.04);
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.login-case h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f6dba;
+    margin-bottom: 0.5rem;
+}
+
+.login-case > p {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin-bottom: 1.8rem;
+    line-height: 1.5;
+}
+
+/* --- Form & Inputs --- */
+.form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.input-case {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    color: #94a3b8;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.input-case input {
+    width: 100%;
+    padding: 14px 16px 14px 48px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    color: #1e293b;
+    background-color: #f8fafc;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-case input::placeholder {
+    color: #94a3b8;
+}
+
+.input-case input:focus {
+    border-color: #0f6dba;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(15, 109, 186, 0.1);
+}
+
+.input-case input:focus + .input-icon,
+.input-case:hover .input-icon {
+    color: #0f6dba;
+}
+
+/* --- Links & Buttons --- */
+.forgot-link {
+    align-self: flex-end;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #0f6dba;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    margin-top: -0.4rem;
+}
+
+.forgot-link:hover {
+    color: #09497d;
+    text-decoration: underline;
+}
+
+.btn-app-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #0f6dba 0%, #09497d 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(15, 109, 186, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-top: 0.5rem;
+}
+
+.btn-app-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(15, 109, 186, 0.4);
+    background: linear-gradient(135deg, #1279ce 0%, #0f6dba 100%);
+}
+
+.btn-app-login:active {
+    transform: translateY(0);
+}
+
+.btn-app-login svg {
+    transition: transform 0.3s ease;
+}
+
+.btn-app-login:hover svg {
+    transform: translateX(4px);
+}
+
+/* --- Footer / Candidatura --- */
+.dont-have {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 1s ease-out;
+}
+
+.dont-have p {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 0.3rem;
+}
+
+.candidatar {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #f5ad1c;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.candidatar:hover {
+    color: #d99510;
+    text-decoration: underline;
+}
+
+/* --- Keyframe Animations --- */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Responsividade para telas menores --- */
+@media (max-width: 480px) {
+    .login-case {
+        margin-top: 4.5rem;
+        padding: 2rem 1.2rem;
+        border-radius: 16px;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+    }
+    body {
+        background-color: #ffffff;
+    }
+    .logo-icon {
+        margin-left: 10%;
+        width: 60px;
+        height: 60px;
+    }
+    .irma {
+        font-size: 2rem;
+        text-shadow: 5px 5px 10px rgb(42, 78, 107);
+        color: #57a5e16c;
+    }
+    .lang-tag {
+        height: 40px;
+        width: 40px;
+        margin-left: -15%;
+    }
+}
